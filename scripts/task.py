@@ -34,6 +34,7 @@ class TaskMetadata:
 
     # Optional fields - Result output
     result_dir: Optional[str | Path] = None  # Result output directory (JSON files)
+    mcp_log_dir: Optional[str | Path] = None  # MCP log directory
 
     # Optional fields - Claude parameters
     permission_mode: str = "bypassPermissions"  # Permission mode
